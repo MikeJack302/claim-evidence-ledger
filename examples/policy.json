@@ -1,0 +1,9 @@
+{
+  "minimum_weighted_coverage": 0.85,
+  "high_importance": 4,
+  "independent_origins_for_high": 2,
+  "require_primary_for_high": true,
+  "default_max_age_days": 730,
+  "max_stale_evidence_rate": 0.10,
+  "minimum_quote_chars": 20
+}
