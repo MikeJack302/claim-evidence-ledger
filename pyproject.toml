@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claim-evidence-ledger"
+version = "0.1.0"
+description = "Offline claim-level citation provenance and quotation audits"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "MikeJack302"}]
+dependencies = []
+
+[project.scripts]
+claim-evidence-ledger = "evidenceledger.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["evidenceledger*"]
